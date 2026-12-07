@@ -79,4 +79,4 @@ def preprocess_and_predict(image_path):
     print(f"辨識結果: {result} (信心度: {confidence*100:.2f}%)")
 
 # 執行預測
-preprocess_and_predict('image.jpg')
+preprocess_and_predict('8.jpg')

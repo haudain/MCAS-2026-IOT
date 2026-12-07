@@ -1,0 +1,41 @@
+[1mdiff --git a/Lab3/7segment_display/raspberrypi-tm1637/demo.py b/Lab3/7segment_display/raspberrypi-tm1637/demo.py[m
+[1mindex 60c314e..e622b9d 100644[m
+[1m--- a/Lab3/7segment_display/raspberrypi-tm1637/demo.py[m
+[1m+++ b/Lab3/7segment_display/raspberrypi-tm1637/demo.py[m
+[36m@@ -6,8 +6,8 @@[m [mfrom time import sleep[m
+ [m
+ import tm1637[m
+ [m
+[31m-CLK = 1     # 請更改至你實際接線的 GPIO 腳位 (BCM GPIO??)[m
+[31m-DIO = 0     # 請更改至你實際接線的 GPIO 腳位 (BCM GPIO??)[m
+[32m+[m[32mCLK = 23     # 請更改至你實際接線的 GPIO 腳位 (BCM GPIO??)[m
+[32m+[m[32mDIO = 24     # 請更改至你實際接線的 GPIO 腳位 (BCM GPIO??)[m
+ DELAY = 0.5[m
+ [m
+ tm = tm1637.TM1637(clk=CLK, dio=DIO) [m
+[1mdiff --git a/Lab3/LED/led.py b/Lab3/LED/led.py[m
+[1mindex a6a81c5..11113a0 100644[m
+[1m--- a/Lab3/LED/led.py[m
+[1m+++ b/Lab3/LED/led.py[m
+[36m@@ -1,7 +1,7 @@[m
+ import RPi.GPIO as GPIO[m
+ import time[m
+ [m
+[31m-PIN =    # 實體腳位 ？？ (BCM GPIO??)，請依你的接線調整[m
+[32m+[m[32mPIN =  11  # 實體腳位 ？？ (BCM GPIO??)，請依你的接線調整[m
+ GPIO.setmode(GPIO.BOARD)[m
+ GPIO.setup(PIN, GPIO.OUT)[m
+ [m
+[1mdiff --git a/Lab3/buzzer/buzzer.py b/Lab3/buzzer/buzzer.py[m
+[1mindex a59d5e2..ca3229a 100644[m
+[1m--- a/Lab3/buzzer/buzzer.py[m
+[1m+++ b/Lab3/buzzer/buzzer.py[m
+[36m@@ -1,7 +1,7 @@[m
+ import RPi.GPIO as GPIO[m
+ import time[m
+ [m
+[31m-PIN2 =        # 實體腳位？？（填你自己的腳位號碼）[m
+[32m+[m[32mPIN2 =  11      # 實體腳位？？（填你自己的腳位號碼）[m
+ freq = 523      # 頻率 (523Hz，大約是 C5)[m
+ [m
+ GPIO.setmode(GPIO.BOARD)[m

@@ -5,8 +5,8 @@ import time
 GPIO.setmode(GPIO.BCM)
 
 # 超聲波模組的 TRIG_y 與 ECHO_r 引腳設定
-TRIG_y =   # GPIO XX
-ECHO_r =   # GPIO XX
+TRIG_y = 22  # GPIO XX
+ECHO_r = 23  # GPIO XX
 
 
 # 設定引腳輸出入模式
@@ -44,13 +44,10 @@ try:
     print("程式啟動，按 Ctrl+C 可以停止測試...")
 
     while True:
-        
         # LAB4-2
-        #
-        # 請在這裡加上判斷距離程式碼，並且輸出訊息
-        # 
-        #
-        #
+        distance = measure_distance()
+        status = "注意！！！" if distance < 20 else "沒事"
+        print("當前感測距離：{:.2f} cm | 當前狀態：{}".format(distance, status))
 
         time.sleep(0.1)  # 稍微停一下，避免畫面跳太快
 
