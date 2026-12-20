@@ -6,7 +6,9 @@
           (2) 先查資料再判斷：例如「台南超過 25 度就嗶兩聲」
           (3) 條件不成立：例如「CPU 超過 80 度就開燈」，預期結果為不開燈
 10-2（40%）新增一個工具並加入 TOOLS，截圖 Agent 呼叫新工具的畫面，並上傳 agent.py
-          例如：blink_led（閃燈）、set_brightness（PWM 調亮度）、play_melody（蜂鳴器播放旋律）
+          例如：take_screenshot（擷取桌面並存成 PNG）、blink_led（閃燈）、
+                set_brightness（PWM 調亮度）、play_melody（蜂鳴器播放旋律）
+          take_screenshot 需要在已啟動圖形桌面的工作階段執行；截圖會存入 Lab10/screenshots/
           建議接上 LED 和蜂鳴器測試；未接線可用模擬模式
 10-3（30%）報告 report.pdf
           (a) 設計 3 個問題，記錄 Agent 呼叫的工具
